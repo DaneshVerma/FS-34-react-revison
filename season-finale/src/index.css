@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.light-navbar {
+  background-color: white;
+  color: crimson;
+}
+
+.dark-navbar {
+  background-color: crimson;
+  color: white;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  width: 100%;
+  height: 10vh;
+  padding: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 2rem;
+}
+
+.toggle-Theme {
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 23px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+}
+
+.light-main {
+  background-color: #f0f0f0;
+  color: black;
+}
+.dark-main {
+  background-color: #333;
+  color: white;
+}
+
+.hero {
+  width: 80%;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-radius: 23px;
+}
+
+.hero-light {
+  background-color: rgb(101, 255, 196);
+  color: crimson;
+}
+
+.hero-dark {
+  background-color: crimson;
+  color: rgb(101, 255, 196);
+}
+
+.bottom {
+  width: 100%;
+  height: 100vh;
+  background-color: aquamarine;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
